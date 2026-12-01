@@ -1,0 +1,25 @@
+{
+  "name": "n1ko84-github-io",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "NIKO_OS 2000 — Niko's Personal Retro OS & Terminal Portfolio (n1ko84.github.io)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && bash scripts/deploy-pages.sh"
+  },
+  "keywords": ["portfolio", "retro-os", "threejs", "react", "vite"],
+  "author": "Niko (Nicholas Emmanuel)",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "vite": "^8.4.0"
+  }
+}
