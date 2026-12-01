@@ -17,8 +17,12 @@ export default function AboutApp({ onOpenApp }) {
   return (
     <div className="readme-wrap bevel-in">
       <div className="readme-hero">
-        <div className="readme-avatar" aria-hidden="true">
-          {PROFILE.name.slice(0, 1).toUpperCase()}
+        <div className="readme-avatar">
+          {PROFILE.avatar ? (
+            <img src={PROFILE.avatar} alt={`${PROFILE.name} profile picture`} className="readme-avatar-img" />
+          ) : (
+            <span aria-hidden="true">{PROFILE.name.slice(0, 1).toUpperCase()}</span>
+          )}
         </div>
         <div>
           <h1 className="readme-name">{PROFILE.name}</h1>

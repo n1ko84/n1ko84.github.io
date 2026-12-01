@@ -10,6 +10,7 @@ export const PROFILE = {
   name: 'Niko',
   fullName: 'Nicholas Emmanuel',
   handle: 'niko',
+  avatar: '/avatar.jpg',
   osName: 'NIKO_OS 2000',
   osVersion: 'v2.000 (Build 0084)',
   tagline: 'IT Student • Developer • IT Technician • 3D & Creative',
