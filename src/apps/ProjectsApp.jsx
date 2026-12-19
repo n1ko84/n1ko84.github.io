@@ -5,23 +5,6 @@ import { playClick } from '../utils/soundFx';
 const CATEGORIES = ['All', 'Apps & Java', 'Systems & Net', '3D & Web'];
 
 function ProjectBanner({ styleType, accent }) {
-  if (styleType === 'willem') {
-    return (
-      <svg viewBox="0 0 280 100" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">
-        <rect width="280" height="100" fill="#c6e626" />
-        <rect x="16" y="14" width="144" height="72" rx="8" fill="#111014" />
-        <circle cx="34" cy="32" r="5" fill="#c6e626" />
-        <text x="46" y="36" fill="#f4f2ee" fontFamily="monospace" fontWeight="bold" fontSize="13">WILLEM</text>
-        <rect x="28" y="48" width="112" height="7" rx="3" fill="#c6e626" opacity="0.9" />
-        <rect x="28" y="61" width="80" height="6" rx="3" fill="rgba(255,255,255,0.35)" />
-        <rect x="174" y="18" width="90" height="64" rx="8" fill="rgba(17,16,20,0.14)" stroke="#111014" strokeWidth="2" />
-        <circle cx="219" cy="44" r="14" fill="#111014" />
-        <circle cx="215" cy="42" r="3" fill="#c6e626" />
-        <circle cx="223" cy="42" r="3" fill="#c6e626" />
-        <text x="188" y="73" fill="#111014" fontFamily="monospace" fontWeight="bold" fontSize="9">FOCUS NUDGE</text>
-      </svg>
-    );
-  }
   if (styleType === 'netrack') {
     return (
       <svg viewBox="0 0 280 100" width="100%" height="100%" preserveAspectRatio="xMidYMid slice">

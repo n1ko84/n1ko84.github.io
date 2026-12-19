@@ -14,7 +14,7 @@ Direct deep-link hashes: `#about`, `#projects`, `#3d`, `#gallery`, `#paint`, `#s
 ## What's Inside
 
 - **README.txt (About & Facts)**: Bio, quick system facts (Dar es Salaam, TZ • Junior Developer • Computer Science • Arch Linux / Fedora / Windows • Neovim / VS Code), skills, certifications (AWS, Cisco, Microsoft, Google, IBM), and contact links (`nicholasgyuzi18@gmail.com`, GitHub, LinkedIn).
-- **Projects Explorer**: Split-pane Win98 folder browser showcasing **Willem**, **NetRack 3D**, **Employee Payroll System**, **Arch + Hyprland Setup**, **Network Lab — Router Config**, **ICT Equipment Inventory System**, **Pi-hole Docker Homelab**, and **NIKO_OS 2000 Desktop**.
+- **Projects Explorer**: Split-pane Win98 folder browser showcasing **NetRack 3D**, **Employee Payroll System**, **Arch + Hyprland Setup**, **Network Lab — Router Config**, **ICT Equipment Inventory System**, **Pi-hole Docker Homelab**, and **NIKO_OS 2000 Desktop**.
 - **Terminal.exe**: Interactive CLI shell (`help`, `neofetch`, `about`, `ls`, `projects`, `skills`, `certs`, `open <app>`, `scheme`, `theme`, `screensaver`, `crt`, `contact`, `cowsay`, `matrix`) with command history and `Tab` autocomplete.
 - **3D_Studio.exe**: Lazy-loaded Three.js WebGL viewport with procedural scenes, drag-and-drop `.glb` model import, camera presets, render modes, and PNG capture.
 - **Display Properties**: 4 OS color schemes (`Classic 98`, `Y2K Lilac`, `Cyber Dark`, `Cozy Peach`), 8 classic wallpapers (`Bliss XP`, `Windows 95`, `Bliss Meadow`, `95 Clouds`, `Y2K Blue Wave`, `98 Space Cosmos`, `Classic Teal 98`, `98 Blue Tiles`), CRT scanlines, and retro screensavers.

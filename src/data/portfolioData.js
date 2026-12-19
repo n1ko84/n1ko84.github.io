@@ -15,14 +15,14 @@ export const PROFILE = {
   osVersion: 'v2.000 (Build 0084)',
   tagline: 'Junior Developer • CS Student • Networking & Homelab • 3D & Creative',
   headline: 'Building things from the ground up.',
-  status: 'Junior Developer studying Computer Science in Dar es Salaam • Building Willem & homelab tools',
+  status: 'Junior Developer studying Computer Science in Dar es Salaam • Building homelab & 3D web tools',
   location: 'Dar es Salaam, Tanzania',
   availability: 'Open to internships, collaborations, or just a conversation about dev, software, or ideas.',
   email: 'nicholasgyuzi18@gmail.com',
   website: 'https://n1ko84.github.io',
   bio: [
     "Based in Dar es Salaam, Tanzania — I'm a Junior Developer studying Computer Science who enjoys working close to the machine, from writing Java, Python, and web apps to configuring network environments and interactive 3D worlds.",
-    "Outside of coursework I build personal projects, explore homelab and self-hosting setups (Proxmox, Docker, Pi-hole), daily-drive Arch Linux with Hyprland, and collaborate with a friend on Willem — an accountability app concept. I learn best by doing: debugging, configuring, and turning ideas into software.",
+    "Outside of coursework I build personal projects, explore homelab and self-hosting setups (Proxmox, Docker, Pi-hole), and daily-drive Arch Linux with Hyprland. I learn best by doing: debugging, configuring, and turning ideas into software.",
     "This desktop is my personal home on the web. Double-click icons, drag windows around, poke the terminal (try neofetch or projects), spin 3D models in 3D_Studio.exe, doodle in Paint, or vibe to WinSynth.",
   ],
   facts: [
@@ -35,7 +35,7 @@ export const PROFILE = {
     { label: 'status', value: '● open to opportunities', accent: true },
   ],
   now: [
-    { label: 'Building', value: 'Willem (accountability app w/ a friend), NetRack 3D & web/app projects' },
+    { label: 'Building', value: 'NetRack 3D, NIKO_OS 2000 & web/app projects' },
     { label: 'Studying', value: 'Computer Science in Dar es Salaam, Tanzania' },
     { label: 'Daily Setup', value: 'Arch Linux + Hyprland (Wayland), Fedora & Neovim / VS Code' },
     { label: 'Homelab & Net', value: 'Proxmox, Docker, Pi-hole DNS, subnetting & router configuration' },
@@ -160,22 +160,6 @@ export const WALLPAPERS = [
 ];
 
 export const PROJECTS = [
-  {
-    id: 'willem',
-    title: 'Willem',
-    category: 'Apps & Java',
-    year: '2026',
-    tagline: 'Accountability app concept that watches your screen and nudges you back when you drift.',
-    description:
-      'An accountability app concept — Willem watches your screen and nudges you back when you drift. A collaborative product build with a friend spanning desktop and mobile UX.',
-    role: 'Product, Desktop & Mobile App (Collaboration)',
-    stack: ['Product', 'Mobile', 'Desktop App', 'UX'],
-    repoUrl: '',
-    statusNote: 'Currently Building',
-    accent: '#c6e626',
-    badge: '★ BUILDING',
-    previewStyle: 'willem',
-  },
   {
     id: 'netrack-3d',
     title: 'NetRack 3D',
