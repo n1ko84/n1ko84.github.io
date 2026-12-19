@@ -93,7 +93,17 @@ export default function AboutApp({ onOpenApp }) {
         ))}
       </div>
 
-      <div className="readme-section-title">04 // CONTACT &amp; LINKS</div>
+      <div className="readme-section-title">04 // CERTIFICATIONS</div>
+      <div className="now-grid">
+        {PROFILE.certifications.map((cert) => (
+          <div key={`${cert.issuer}-${cert.title}`} className="now-card">
+            <strong>{cert.issuer}</strong>
+            <span>{cert.title}</span>
+          </div>
+        ))}
+      </div>
+
+      <div className="readme-section-title">05 // CONTACT &amp; LINKS</div>
       <p className="readme-p" style={{ marginBottom: '8px' }}>
         {PROFILE.availability}
       </p>

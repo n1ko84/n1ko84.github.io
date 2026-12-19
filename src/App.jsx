@@ -207,7 +207,7 @@ export default function App() {
         icon: <NotepadIcon size={34} />,
         smallIcon: <NotepadIcon size={16} />,
         menuItems: ['File', 'Edit', 'Format', 'Help'],
-        statusLeft: 'Personal Home • IT Student / Dev / Networking / 3D',
+        statusLeft: 'Personal Home • Junior Dev / CS / Networking / 3D',
         statusRight: 'UTF-8',
         minWidth: 320,
         minHeight: 280,

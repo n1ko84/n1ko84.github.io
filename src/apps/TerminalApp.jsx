@@ -9,6 +9,7 @@ const COMMAND_LIST = [
   'ls',
   'projects',
   'skills',
+  'certs',
   'open',
   'theme',
   'scheme',
@@ -91,6 +92,7 @@ export default function TerminalApp({
           { text: '  ls              List desktop apps & files' },
           { text: '  projects        Browse featured dev / 3D / design work' },
           { text: '  skills          List tools & disciplines' },
+          { text: '  certs           List certifications' },
           { text: '  open <app>      Launch: readme | 3d | projects | gallery | paint | synth | display' },
           { text: '  scheme <name>   OS Color Scheme: classic | lilac | cyber | peach' },
           { text: '  theme <name>    Wallpaper: xp | win95 | meadow | clouds | wave | space | teal | tiles' },
@@ -108,9 +110,9 @@ export default function TerminalApp({
           { text: '   __________________      niko@portfolio', tone: 'accent' },
           { text: '  |  ______________  |     ------------------------------' },
           { text: '  | |  niko@arch$  | |     OS:       ' + PROFILE.osName + ' (Arch / Fedora / Win)' },
-          { text: '  | |  IT + 3D WEB | |     Roles:    ' + PROFILE.tagline },
+          { text: '  | |  DEV + 3DWEB | |     Roles:    ' + PROFILE.tagline },
           { text: '  | |______________| |     Editor:   Neovim / VS Code' },
-          { text: '  |__________________|     Studying: Information Technology (ICT)' },
+          { text: '  |__________________|     Studying: Computer Science' },
           { text: '      _[________]_         Scheme:   ' + colorScheme + ' / ' + wallpaper + (crtEnabled ? ' (CRT)' : '') },
           { text: '  ___/____________\\___     Location: ' + PROFILE.location },
           { text: '  [::::::::::::::::::]     Home:     ' + PROFILE.website },
@@ -160,6 +162,14 @@ export default function TerminalApp({
         Object.entries(PROFILE.skills).forEach(([group, list]) => {
           out.push({ text: `[${group}]`, tone: 'warn' });
           out.push({ text: `  ${list.join('  •  ')}` });
+        });
+        break;
+
+      case 'certs':
+      case 'certifications':
+        out.push({ text: 'Certifications:', tone: 'warn' });
+        PROFILE.certifications.forEach((c) => {
+          out.push({ text: `  * ${c.issuer.padEnd(10)} ${c.title}` });
         });
         break;
 
