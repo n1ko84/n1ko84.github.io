@@ -725,7 +725,7 @@ export default function App() {
             </div>
             <p className="indie-status-text">{PROFILE.status}</p>
             <div className="badges-88x31">
-              <span className="badge-mini b1">ARCH + HYPR</span>
+              <span className="badge-mini b1">DEV</span>
               <span className="badge-mini b2">REACT + 3D</span>
               <span className="badge-mini b3">HOMELAB</span>
               <span className="badge-mini b4">DAR ES SALAAM</span>
